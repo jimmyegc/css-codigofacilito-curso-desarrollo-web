@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*
+#042940
+#005C53
+#9FC131
+#DBF227
+#D6D58E
+*/
+
+html {
+  font-family: 'Nunito', sans-serif;
+}
+
+
+
+.container {
+  background: #141E30;
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to right, #243B55, #141E30);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to right, #243B55, #141E30);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content {
+  max-width: 960px;
+  max-height: 500px;
+  width: 100%;
+  height: 80vh;
+  background-color: white;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+  border-radius: 4px;
+  position: relative;
+  overflow: scroll;
+}
+
+.actions {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.close {
+  height: 40px;
+  width: 40px;
+  color: white;
+  border-radius: 50%;
+  background-color: red;
+  display: inline-block;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+  cursor: pointer;
+  font-weight: 300;
+}
+
+a {
+  text-decoration: none;
+  color: #042940;
+}
+
+a:hover {
+  text-decoration: underline;
+  opacity: 0.8;
+}
+
+img {
+  width: 100%;
+}
+
+.title {
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.title-item {
+  padding-bottom: 1em;
+  border-bottom: solid 2px #9FC131;
+  font-weight: 2em;
+}
+
+.paragraph {
+  line-height: 1.8em;
+  font-weight: 300;
+}
+
+.table {
+  width: 100%;
+  border-spacing: 0;
+}
+
+.table td,
+.table th {
+  padding: 1em;
+  text-align: left;
+}
+
+.table tr:nth-child(even) {
+  background-color: #D6D58E;
+}
+
+td {
+  border: solid 1px;
+}
+
+.fa-star,
+.fa-star-o {
+  color: #ffc400;
+}
+
+.position {
+  background-color: #042940;
+  color: white;
+  padding: .5em;
+  border-radius: 4px;
+  margin-right: 0.5em;
+}
+
+.address {
+  font-weight: bold;
+  color: #042940;
+  font-size: 1.2em;
+  margin-top: 1em;
+  display: inline-block;
+}
+
+.main-image {
+  height: 250px;
+  float: left;
+  margin-right: 1em;
+}
+
+.text {
+  margin-top: 1em;
+}
+
+.content {
+  padding: 1em;
+}
+
+td {
+  display: block;
+  width: 100%;
+}
+
+td:nth-of-type(1) {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #642b64
+}
+
+th {
+  display: none;
+}
+
+/*
+1. !important
+2. Atributo style
+
+Selectores 
+
+1. Selectores por ID
+2. Selectores de clase, atributos y pseudo clases
+3. Selectores de tipo y pseudo elementos
+
+*/
+
+@media (min-width: 900px) {
+
+  th,
+  td {
+    display: table-cell;
+    width: auto;
+  }
+
+  td:nth-of-type(1) {
+    font-size: 1em;
+  }
+
+  .content {
+    padding: 1.8em;
+  }
+
+  img {
+    width: 50%;
+  }
+}
+
+@media (min-height: 500px) {
+  .content {
+    height: 500px;
+  }
+}
